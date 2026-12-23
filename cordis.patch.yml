@@ -1,0 +1,5 @@
+- insert:
+    - id: voice-control
+      name: '@local/dsh-voice-control'
+      config:
+        dataDir: !!js dshHomePath('voice-control')

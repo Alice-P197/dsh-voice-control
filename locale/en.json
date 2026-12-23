@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Voice control",
+    "description": "Control DeepSeek Harness by voice with a custom wake word and voiceprint: spoken commands are sent automatically, replies are read aloud, with cues, continuous conversation, and voice commands for sessions and workspaces. Wake word and voiceprint run locally; command recognition can use local SenseVoice or DeepSeek cloud.",
+    "detail": "docs/DETAIL.md"
+  }
+}

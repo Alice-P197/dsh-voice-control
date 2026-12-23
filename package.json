@@ -1,0 +1,51 @@
+{
+  "name": "@local/dsh-voice-control",
+  "version": "0.2.0",
+  "description": "Wake-word voice control for DeepSeek Harness with local KWS, custom wake words and voiceprint, auto-send and spoken replies, cues, and voice commands for sessions and workspaces.",
+  "type": "module",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Alice-P197/dsh-voice-control.git"
+  },
+  "homepage": "https://github.com/Alice-P197/dsh-voice-control#readme",
+  "bugs": {
+    "url": "https://github.com/Alice-P197/dsh-voice-control/issues"
+  },
+  "scripts": {
+    "setup:models": "powershell -ExecutionPolicy Bypass -File scripts/setup-models.ps1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "worker.cjs",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "vendor",
+    "scripts",
+    "LICENSE",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "license": "MIT"
+}

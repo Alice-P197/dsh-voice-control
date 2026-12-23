@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "语音操控",
+    "description": "用唤醒词和声纹语音操控 DeepSeek Harness：唤醒后自动发送语音、自动朗读回复，支持提示音、连续对话，以及用语音新建或切换会话和工作区。唤醒与声纹在本机运行，命令识别可选择本地 SenseVoice 或 DeepSeek 云端。",
+    "detail": "docs/DETAIL.md"
+  }
+}
